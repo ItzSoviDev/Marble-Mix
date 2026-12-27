@@ -1,0 +1,6 @@
+{
+  "name": "MarbleMix 3D",
+  "description": "3D rhythmic marble-run music visualizer that turns unlimited 10-second song clips into a synchronized kinetic instrument wall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
